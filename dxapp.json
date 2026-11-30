@@ -83,10 +83,10 @@
   ],
   "details": {
     "upstreamAuthor": "Illumina",
-    "upstreamVersion": "v4.0.3",
+    "upstreamVersion": "v4.6.2",
     "upstreamLicenses": ["-"],
     "citations": ["-"],
-    "upstreamUrl": "https://support.illumina.com/content/dam/illumina-support/documents/documentation/software_documentation/bcl2fastq/bcl2fastq2_guide_15051736_v2.pdf"
+    "upstreamUrl": "https://support.illumina.com/content/dam/illumina-support/documents/downloads/software/BCLConvert/release-notes/200086288_00_BCL_Convert_4.6.2_Customer_Release_Notes.pdf"
   },
   "ignoreReuse": false,
   "regionalOptions": {
